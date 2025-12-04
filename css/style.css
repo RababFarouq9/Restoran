@@ -1,0 +1,81 @@
+* { box-sizing: border-box; }
+:root {
+  --warning: #fffb07;
+  --light: #F1F8FF;
+  --dark: #0F172B;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body { position: relative; }
+
+/* Navbar hover */
+.navbar-dark .nav-link:hover,
+.navbar-dark .nav-link.active { color: var(--warning) !important; }
+
+/* FadeInUp animation */
+.fadeInUp {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeInUp 0.9s ease-out forwards;
+  position: relative;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero Image */
+.hero-img { width: 100%; max-width: 400px; height: auto; object-fit: cover; }
+
+/* About Section Images */
+.about-section img { width: 100%; max-width: 250px; height: 180px; object-fit: cover; margin: 0 auto; display: block; }
+
+/* Menu Section Images */
+.menu-item img { width: 100%; max-width: 120px; height: 100px; object-fit: cover; }
+
+/* Menu Item Container */
+.menu-item { overflow: hidden; width: 100%; gap: 15px; display: flex; align-items: center; }
+
+/* Section Titles */
+.section-title { font-size: 30px; margin-bottom: 20px; }
+
+
+/* إزالة أي مسافات بين الأعمدة */
+.reservation-section .row {
+  margin: 0;
+  gap: 0;
+}
+
+/* الصورة */
+.reservation-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* الفورم */
+.reservation-form {
+  background-color: #1f1f1f; /* خلفية dark */
+  color: #fff;
+  height: 100%;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Responsive: على الموبايل الصورة فوق الفورم */
+@media (max-width: 991px) {
+  .reservation-section .row {
+    flex-direction: column;
+  }
+  .reservation-img {
+    height: 300px; /* ارتفاع مناسب على الموبايل */
+  }
+}

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoran</title>
+  <link rel="stylesheet" href="boot/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Global */
+    * { box-sizing: border-box; margin:0; padding:0; }
+    :root { --warning:#fffb07;  --light:#F1F8FF; }
+    html, body { overflow-x: hidden; scroll-behavior: smooth; font-family: 'Poppins', sans-serif; }
+
+    /* FadeInUp Animation */
+    .fadeInUp { opacity: 0; transform: translateY(50px); animation: fadeInUp 0.9s ease-out forwards; }
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(50px);} to { opacity:1; transform:translateY(0);} }
+
+    /* Hero */
+    .hero-header { padding-top: 80px; }
+    .hero-img { width: 100%; max-width: 400px; height: auto; object-fit: cover; }
+
+    /* About */
+    .about-section img { width:100%; max-width:250px; height:180px; object-fit:cover; display:block; margin:0 auto; }
+
+    /* Menu */
+    .menu-item img { width: 100%; max-width: 120px; height: 100px; object-fit: cover; }
+    .menu-item { display:flex; align-items:center; gap:15px; }
+
+    /* Team */
+    .team-item img { width:100%; object-fit:cover; }
+
+    /* Reservation */
+    .reservation-section img { width:100%; max-width:500px; height:auto; object-fit:cover; }
+
+    /* Footer */
+    .footer a { text-decoration:none; }
+    .section-title { font-size: 1.2rem; letter-spacing: 1px; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top p-3">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="fa fa-utensils text-warning me-2"></i>Restoran</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-light" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Service</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Contact</a></li>
+      </ul>
+      <a href="#" class="btn btn-warning ms-lg-3">Book A Table</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-header bg-dark">
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 text-center text-lg-start fadeInUp" style="animation-delay:0.3s;">
+        <h1 class="display-4 text-white">Enjoy Our Delicious Meal</h1>
+        <p class="text-white mb-4">Fresh ingredients, homemade sauces, and a perfect dining experience.</p>
+        <a href="#" class="btn btn-warning py-2 px-4">Book A Table</a>
+      </div>
+      <div class="col-lg-6 text-center text-lg-end fadeInUp" style="animation-delay:0.4s;">
+        <img src="imgs/img1.png" class="hero-img" alt="Hero Image">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="container-xxl py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-sm-6 fadeInUp" style="animation-delay:.1s;">
+        <div class="service-item rounded pt-3 shadow-sm bg-white h-100 text-center p-4">
+          <i class="fa fa-user-tie fa-3x text-warning mb-3"></i>
+          <h5>Master Chefs</h5>
+          <p>Professional chefs making delicious meals.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6 fadeInUp" style="animation-delay:.2s;">
+        <div class="service-item rounded pt-3 shadow-sm bg-white h-100 text-center p-4">
+          <i class="fa fa-utensils fa-3x text-warning mb-3"></i>
+          <h5>Quality Food</h5>
+          <p>Only fresh and quality ingredients.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6 fadeInUp" style="animation-delay:.3s;">
+        <div class="service-item rounded pt-3 shadow-sm bg-white h-100 text-center p-4">
+          <i class="fa fa-cart-plus fa-3x text-warning mb-3"></i>
+          <h5>Online Order</h5>
+          <p>Order easily from home.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6 fadeInUp" style="animation-delay:.4s;">
+        <div class="service-item rounded pt-3 shadow-sm bg-white h-100 text-center p-4">
+          <i class="fa fa-headset fa-3x text-warning mb-3"></i>
+          <h5>24/7 Service</h5>
+          <p>We are always ready to serve you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="container-xxl py-5 about-section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-6 fadeInUp" style="animation-delay:.1s;"><img src="imgs/about1.jpg" alt=""></div>
+          <div class="col-6 fadeInUp" style="animation-delay:.2s;"><img src="imgs/about3.jpg" alt=""></div>
+          <div class="col-6 fadeInUp" style="animation-delay:.3s;"><img src="imgs/about12.jpg" alt=""></div>
+          <div class="col-6 fadeInUp" style="animation-delay:.4s;"><img src="imgs/about11.jpg" alt=""></div>
+        </div>
+      </div>
+      <div class="col-lg-6 fadeInUp" style="animation-delay:.5s;">
+        <h5 class="section-title text-warning fw-bold">About Us</h5>
+        <h1>Welcome To <i class="fa fa-utensils text-warning"></i>Restoran</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni deserunt velit rerum minus.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni deserunt velit rerum minus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section class="container-xxl py-5 menu-section">
+  <div class="container">
+    <div class="text-center fadeInUp" style="animation-delay:0.2s;">
+      <h5 class="section-title text-warning fw-bold">Food Menu</h5>
+      <h1 class="mb-5">Most Popular Items</h1>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6 fadeInUp" style="animation-delay:0.3s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu1.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Chicken Burger</span>
+              <span class="text-warning">$100</span>
+            </h5>
+            <small>Delicious chicken burger with fresh ingredients.</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu2.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu3.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu4.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu5.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu6.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu7.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu8.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu9.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+         <div class="col-lg-6 fadeInUp" style="animation-delay:0.4s;">
+        <div class="d-flex align-items-center menu-item">
+          <img src="imgs/menu10.jpg" alt="">
+          <div class="ps-3">
+            <h5 class="d-flex justify-content-between border-bottom pb-2">
+              <span>Beef Burger</span>
+              <span class="text-warning">$120</span>
+            </h5>
+            <small>Juicy beef burger with homemade sauce.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reservation Section -->
+<section class="reservation-section">
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+
+      <!-- الصورة -->
+      <div class="col-lg-6">
+        <img src="imgs/form.jpg" alt="Reservation Image" class="reservation-img">
+      </div>
+
+      <!-- الفورم -->
+      <div class="col-lg-6">
+        <div class="reservation-form">
+          <h5 class="section-title text-warning fw-bold">Reservation</h5>
+          <h1 class="mb-4 text-capitalize">Book a Table Online</h1>
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name"></div>
+              <div class="col-md-6"><input type="email" class="form-control" placeholder="Your Email"></div>
+              <div class="col-md-6"><input type="date" class="form-control"></div>
+              <div class="col-md-6">
+                <select class="form-select">
+                  <option>1 Person</option>
+                  <option>2 People</option>
+                  <option>3 People</option>
+                </select>
+              </div>
+              <div class="col-12"><textarea class="form-control" placeholder="Special Request" rows="4"></textarea></div>
+              <div class="col-12"><button class="btn btn-warning w-100 py-2" type="submit">Book Now</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Team Section -->
+<section class="container-xxl pt-5 pb-3">
+  <div class="container">
+    <div class="text-center fadeInUp" style="animation-delay: .3s;">
+      <h5 class="section-title text-warning fw-bold">Team Members</h5>
+      <h1 class="mb-5">Our Master Chefs</h1>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6 fadeInUp" style="animation-delay:.3s;">
+        <div class="team-item text-center rounded overflow-hidden">
+          <div class="rounded-circle overflow-hidden m-4"><img src="imgs/team1.jpg" class="img-fluid" alt=""></div>
+          <h5 class="mb-0">Full Name</h5>
+          <small>Designation</small>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fadeInUp" style="animation-delay:.4s;">
+        <div class="team-item text-center rounded overflow-hidden">
+          <div class="rounded-circle overflow-hidden m-4"><img src="imgs/team2.jpg" class="img-fluid" alt=""></div>
+          <h5 class="mb-0">Full Name</h5>
+          <small>Designation</small>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fadeInUp" style="animation-delay:.5s;">
+        <div class="team-item text-center rounded overflow-hidden">
+          <div class="rounded-circle overflow-hidden m-4"><img src="imgs/team3.jpg" class="img-fluid" alt=""></div>
+          <h5 class="mb-0">Full Name</h5>
+          <small>Designation</small>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 fadeInUp" style="animation-delay:.6s;">
+        <div class="team-item text-center rounded overflow-hidden">
+          <div class="rounded-circle overflow-hidden m-4"><img src="imgs/team4.jpg" class="img-fluid" alt=""></div>
+          <h5 class="mb-0">Full Name</h5>
+          <small>Designation</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="container-fluid bg-dark text-light pt-5 mt-5">
+  <div class="container py-5">
+    <div class="row g-5">
+      <div class="col-lg-3 col-md-6">
+        <h4 class="section-title text-warning fw-bold mb-4">Company</h4>
+        <a href="#" class="btn btn-link text-warning">About Us</a>
+        <a href="#" class="btn btn-link text-warning">Contact Us</a>
+        <a href="#" class="btn btn-link text-warning">Reservation</a>
+        <a href="#" class="btn btn-link text-warning">Privacy Policy</a>
+        <a href="#" class="btn btn-link text-warning">Terms & Conditions</a>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h4 class="section-title text-warning fw-bold mb-4">Contact</h4>
+        <p><i class="fa fa-map-marker-alt"></i> 123 Strat, New York, USA</p>
+        <p><i class="fa fa-phone-alt"></i> +123 564 76890</p>
+        <p><i class="fa fa-envelope me-3"></i> Info@example.com</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h4 class="section-title text-warning fw-bold mb-4">Opening</h4>
+        <h5 class="text-light fw-normal">Monday - Saturday</h5>
+        <p>09AM - 09PM</p>
+        <h5 class="text-light fw-normal">Sunday</h5>
+        <p>10AM - 08PM</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h4 class="section-title text-warning fw-bold mb-4">Newsletter</h4>
+        <p>Subscribe to our newsletter to get updates.</p>
+        <div class="position-relative">
+          <input type="text" class="form-control border-warning w-100 py-3 ps-4 pe-5" placeholder="Email">
+          <button class="btn btn-warning py-2 position-absolute top-0 end-0 me-2">SignUp</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      &copy; 2025 <a href="#" class="text-warning text-decoration-none">Restoran</a>. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="boot/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
